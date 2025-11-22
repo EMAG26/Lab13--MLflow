@@ -1,0 +1,14 @@
+artifact_uri: /workspaces/Lab13--MLflow/mlruns/878091496850906274/460e48bc78784ed7a8c3184b0656186c/artifacts
+end_time: 1763771730701
+entry_point_name: ''
+experiment_id: '878091496850906274'
+lifecycle_stage: active
+run_id: 460e48bc78784ed7a8c3184b0656186c
+run_name: lr_0.01_ep_3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763771697590
+status: 3
+tags: []
+user_id: codespace

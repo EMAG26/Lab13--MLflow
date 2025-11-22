@@ -1,0 +1,10 @@
+artifact_location: /workspaces/Lab13--MLflow/mlruns/878091496850906274/models/m-4002fc770574461181220c3aa5aaf839/artifacts
+creation_timestamp: 1763772395941
+experiment_id: '878091496850906274'
+last_updated_timestamp: 1763772415504
+model_id: m-4002fc770574461181220c3aa5aaf839
+model_type: ''
+name: model
+source_run_id: 1f8fb705c2c746ea944c1510ebc3d2cc
+status: 2
+status_message: null
